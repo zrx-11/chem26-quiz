@@ -6,7 +6,14 @@
 
 GitHub Pages 地址：`https://zrx-11.github.io/chem26-quiz/`
 
-站点由 GitHub Actions 自动部署：工作流下载已构建的单文件题库页面，再发布到 Pages。
+仓库通过 GitHub Actions 把构建好的单文件题库页面发布到 `gh-pages` 分支。
+
+## 首次启用 Pages
+
+1. 打开仓库 **Settings → Pages**。
+2. Source 选择 **Deploy from a branch**。
+3. Branch 选择 **gh-pages**，目录选择 **/ (root)**，保存。
+4. 等 1–2 分钟访问上面的地址。
 
 ## 内容
 
@@ -21,7 +28,7 @@ GitHub Pages 地址：`https://zrx-11.github.io/chem26-quiz/`
 
 ## 更新
 
-修改 `SITE_URL` 指向的构建产物后，在 Actions 页面手动运行 `Deploy question bank to Pages`，或在 `main` 分支推送新提交触发。
+修改 `SITE_URL` 指向的构建产物后，在 Actions 页面手动运行 `Publish built site to gh-pages`，或在 `main` 分支推送新提交触发。
 
 ## 版权
 
